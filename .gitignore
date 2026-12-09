@@ -1,0 +1,15 @@
+.gradle/
+local.properties
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/caches/
+.idea/modules.xml
+*.iml
+**/build/
+out/
+.DS_Store
+Thumbs.db
+*.zip
+*.apk
+*.aab

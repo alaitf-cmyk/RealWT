@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- телефон -->
+    <path
+        android:fillColor="#FFE8E8E8"
+        android:fillType="evenOdd"
+        android:pathData="M29,34h10a4,4 0 0 1 4,4v32a4,4 0 0 1 -4,4h-10a4,4 0 0 1 -4,-4V38a4,4 0 0 1 4,-4z M29.4,36.4h9.2a2,2 0 0 1 2,2v31.2a2,2 0 0 1 -2,2h-9.2a2,2 0 0 1 -2,-2V38.4a2,2 0 0 1 2,-2z" />
+    <!-- часы: ремешки и корпус -->
+    <path
+        android:fillColor="#FFE8E8E8"
+        android:pathData="M67.5,32h7a1.5,1.5 0 0 1 1.5,1.5V44.5h-10V33.5a1.5,1.5 0 0 1 1.5,-1.5z M66,63.5h10V74.5a1.5,1.5 0 0 1 -1.5,1.5h-7a1.5,1.5 0 0 1 -1.5,-1.5z" />
+    <path
+        android:fillColor="#FFE8E8E8"
+        android:fillType="evenOdd"
+        android:pathData="M71,44a10,10 0 1 1 0,20a10,10 0 1 1 0,-20z M71,46.6a7.4,7.4 0 1 1 0,14.8a7.4,7.4 0 1 1 0,-14.8z" />
+    <!-- стрелки обмена -->
+    <path
+        android:fillColor="#FFF6B500"
+        android:pathData="M45.5,48.8h10v1.4h-10z M55,46.9L58.8,49.5L55,52.1z M49,57.8h10v1.4h-10z M49,55.9L45.2,58.5L49,61.1z M71,51.8a2.2,2.2 0 1 1 0,4.4a2.2,2.2 0 1 1 0,-4.4z" />
+</vector>

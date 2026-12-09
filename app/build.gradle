@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'com.alai.manager'
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = 'com.alai.manager'
+        minSdk = 30
+        targetSdk = 29
+        versionCode = 3
+        versionName = "1.2"
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.google.android.gms:play-services-wearable:19.0.0'
+    implementation 'androidx.core:core:1.13.1'
+}
